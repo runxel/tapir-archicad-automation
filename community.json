@@ -1,0 +1,1066 @@
+{
+ "version": 1,
+ "generatedAt": "2026-12-28T11:48:29Z",
+ "months": [
+  {
+   "month": "2022-07",
+   "commits": 19
+  },
+  {
+   "month": "2022-08",
+   "commits": 3
+  },
+  {
+   "month": "2022-09",
+   "commits": 36
+  },
+  {
+   "month": "2022-10",
+   "commits": 11
+  },
+  {
+   "month": "2022-11",
+   "commits": 16
+  },
+  {
+   "month": "2022-12",
+   "commits": 5
+  },
+  {
+   "month": "2023-01",
+   "commits": 7
+  },
+  {
+   "month": "2023-02",
+   "commits": 9
+  },
+  {
+   "month": "2023-03",
+   "commits": 10
+  },
+  {
+   "month": "2023-04",
+   "commits": 12
+  },
+  {
+   "month": "2023-05",
+   "commits": 1
+  },
+  {
+   "month": "2023-06",
+   "commits": 0
+  },
+  {
+   "month": "2023-07",
+   "commits": 0
+  },
+  {
+   "month": "2023-08",
+   "commits": 0
+  },
+  {
+   "month": "2023-09",
+   "commits": 6
+  },
+  {
+   "month": "2023-10",
+   "commits": 7
+  },
+  {
+   "month": "2023-11",
+   "commits": 0
+  },
+  {
+   "month": "2023-12",
+   "commits": 0
+  },
+  {
+   "month": "2024-01",
+   "commits": 4
+  },
+  {
+   "month": "2024-02",
+   "commits": 9
+  },
+  {
+   "month": "2024-03",
+   "commits": 0
+  },
+  {
+   "month": "2024-04",
+   "commits": 0
+  },
+  {
+   "month": "2024-05",
+   "commits": 0
+  },
+  {
+   "month": "2024-06",
+   "commits": 2
+  },
+  {
+   "month": "2024-07",
+   "commits": 14
+  },
+  {
+   "month": "2024-08",
+   "commits": 20
+  },
+  {
+   "month": "2024-09",
+   "commits": 22
+  },
+  {
+   "month": "2024-10",
+   "commits": 32
+  },
+  {
+   "month": "2024-11",
+   "commits": 28
+  },
+  {
+   "month": "2024-12",
+   "commits": 2
+  },
+  {
+   "month": "2025-01",
+   "commits": 12
+  },
+  {
+   "month": "2025-02",
+   "commits": 3
+  },
+  {
+   "month": "2025-03",
+   "commits": 3
+  },
+  {
+   "month": "2025-04",
+   "commits": 27
+  },
+  {
+   "month": "2025-05",
+   "commits": 39
+  },
+  {
+   "month": "2025-06",
+   "commits": 32
+  },
+  {
+   "month": "2025-07",
+   "commits": 38
+  },
+  {
+   "month": "2025-08",
+   "commits": 32
+  },
+  {
+   "month": "2025-09",
+   "commits": 9
+  },
+  {
+   "month": "2025-10",
+   "commits": 7
+  },
+  {
+   "month": "2025-11",
+   "commits": 54
+  },
+  {
+   "month": "2025-12",
+   "commits": 34
+  },
+  {
+   "month": "2026-01",
+   "commits": 10
+  },
+  {
+   "month": "2026-02",
+   "commits": 28
+  },
+  {
+   "month": "2026-03",
+   "commits": 8
+  },
+  {
+   "month": "2026-04",
+   "commits": 6
+  },
+  {
+   "month": "2026-05",
+   "commits": 48
+  },
+  {
+   "month": "2026-06",
+   "commits": 67
+  },
+  {
+   "month": "2026-07",
+   "commits": 93
+  },
+  {
+   "month": "2026-08",
+   "commits": 70
+  },
+  {
+   "month": "2026-09",
+   "commits": 65
+  },
+  {
+   "month": "2026-10",
+   "commits": 253
+  },
+  {
+   "month": "2026-11",
+   "commits": 352
+  }
+ ],
+ "totals": {
+  "commits": 1974,
+  "discordMembers": 782,
+  "participants": 75
+ },
+ "topContributors": [
+  {
+   "name": "tlorantfy",
+   "login": "tlorantfy",
+   "commits": 451,
+   "reports": 0,
+   "tests": 0,
+   "since": "2024-07",
+   "releases": 1,
+   "commands": {
+    "built": {
+     "count": 101,
+     "areas": [
+      "elements",
+      "design options",
+      "keynotes"
+     ]
+    }
+   },
+   "components": {
+    "built": 223,
+    "asked": 5
+   },
+   "parts": [
+    "addon",
+    "grasshopper",
+    "website",
+    "scripts"
+   ],
+   "assisted": 29,
+   "role": "contributor"
+  },
+  {
+   "name": "Parikshit Wadhwa",
+   "login": "parikshit99",
+   "commits": 422,
+   "reports": 0,
+   "tests": 0,
+   "since": "2026-10",
+   "commands": {
+    "built": {
+     "count": 24,
+     "areas": [
+      "MEP",
+      "attributes",
+      "developer tools"
+     ]
+    },
+    "asked": {
+     "count": 1,
+     "areas": [
+      "elements"
+     ]
+    }
+   },
+   "scripts": [
+    "Building Material Property Audit",
+    "Bulk View Renamer",
+    "Classification Overview",
+    "Copy Settings to Selection",
+    "Curtain Wall Panel Numbering",
+    "Cut and Fill",
+    "Department Adjacency and Travel Check",
+    "Distribution Board Schedule",
+    "Door and Window Numbering by Zone",
+    "Drawing Status Report",
+    "Drawing Title Unifier",
+    "Electrical and Plumbing Check",
+    "Escape Travel Distances",
+    "Evacuation Simulation (JuPedSim)",
+    "Flattened PDF Publisher",
+    "Material Take-Off",
+    "Missing Library Parts",
+    "Object Counter",
+    "Place Symbols in Rooms",
+    "Property Value Exporter",
+    "Property Value Importer",
+    "Room Acoustics (RT60, C50, D50)",
+    "Room Finishes Schedule",
+    "Run Lengths",
+    "Sheet Index Export",
+    "Story Setup",
+    "Structural Scheme Check",
+    "Symbol Legend",
+    "Electrical and Plumbing Symbol Numbering",
+    "Find and Replace in Texts",
+    "Visibility Graph Analysis",
+    "Wall Clearance",
+    "Wheelchair Turning Circle",
+    "Zone Area Check"
+   ],
+   "parts": [
+    "tests",
+    "addon",
+    "automation",
+    "website"
+   ],
+   "assisted": 31,
+   "role": "contributor"
+  },
+  {
+   "name": "archispatialist",
+   "login": "archispatialist",
+   "commits": 279,
+   "reports": 0,
+   "tests": 0,
+   "since": "2026-11",
+   "commands": {
+    "asked": {
+     "count": 11,
+     "areas": [
+      "views, layouts and the Navigator",
+      "elements"
+     ]
+    }
+   },
+   "role": "contributor"
+  },
+  {
+   "name": "SzamosiMate",
+   "login": "SzamosiMate",
+   "commits": 169,
+   "reports": 0,
+   "tests": 0,
+   "since": "2025-04",
+   "releases": 1,
+   "commands": {
+    "built": {
+     "count": 4,
+     "areas": [
+      "views, layouts and the Navigator",
+      "favorites",
+      "groups"
+     ]
+    }
+   },
+   "parts": [
+    "addon",
+    "tests",
+    "website",
+    "scripts"
+   ],
+   "role": "contributor"
+  },
+  {
+   "name": "MathiasJon",
+   "login": "MathiasJon",
+   "commits": 164,
+   "reports": 0,
+   "tests": 0,
+   "since": "2025-11",
+   "commands": {
+    "built": {
+     "count": 63,
+     "areas": [
+      "attributes",
+      "views, layouts and the Navigator",
+      "elements"
+     ]
+    },
+    "asked": {
+     "count": 1,
+     "areas": [
+      "attributes"
+     ]
+    }
+   },
+   "components": {
+    "built": 1,
+    "asked": 2
+   },
+   "parts": [
+    "addon",
+    "scripts",
+    "tests"
+   ],
+   "assisted": 67,
+   "role": "contributor"
+  },
+  {
+   "name": "Cri5chan",
+   "login": "Cri5chan",
+   "commits": 142,
+   "reports": 0,
+   "tests": 0,
+   "since": "2026-10",
+   "commands": {
+    "built": {
+     "count": 21,
+     "areas": [
+      "elements",
+      "attributes",
+      "views, layouts and the Navigator"
+     ]
+    }
+   },
+   "components": {
+    "built": 5
+   },
+   "parts": [
+    "addon",
+    "scripts",
+    "tests",
+    "grasshopper"
+   ],
+   "assisted": 99,
+   "role": "contributor"
+  },
+  {
+   "name": "Ben Tristem",
+   "login": "BenTristem",
+   "commits": 139,
+   "reports": 0,
+   "tests": 0,
+   "since": "2026-10",
+   "commands": {
+    "built": {
+     "count": 3,
+     "areas": [
+      "Archicad and the add-on",
+      "MEP"
+     ]
+    }
+   },
+   "parts": [
+    "addon",
+    "tests",
+    "scripts"
+   ],
+   "role": "contributor"
+  },
+  {
+   "name": "Viktor Kovacs",
+   "login": "kovacsv",
+   "commits": 129,
+   "reports": 0,
+   "tests": 0,
+   "since": "2022-09",
+   "releases": 1,
+   "commands": {
+    "built": {
+     "count": 42,
+     "areas": [
+      "elements",
+      "issues and BCF",
+      "attributes"
+     ]
+    }
+   },
+   "components": {
+    "built": 14
+   },
+   "parts": [
+    "addon",
+    "automation",
+    "website",
+    "grasshopper"
+   ],
+   "role": "contributor"
+  },
+  {
+   "name": "Aziz Nacer",
+   "login": "aziznacer3d-create",
+   "commits": 94,
+   "reports": 0,
+   "tests": 0,
+   "since": "2026-11",
+   "commands": {
+    "built": {
+     "count": 21,
+     "areas": [
+      "elements",
+      "design options",
+      "projects"
+     ]
+    }
+   },
+   "parts": [
+    "addon",
+    "tests",
+    "scripts"
+   ],
+   "assisted": 100,
+   "role": "contributor"
+  },
+  {
+   "name": "weltmaister",
+   "login": "weltmaister",
+   "commits": 73,
+   "reports": 0,
+   "tests": 0,
+   "since": "2026-05",
+   "commands": {
+    "built": {
+     "count": 3,
+     "areas": [
+      "elements",
+      "views, layouts and the Navigator"
+     ]
+    }
+   },
+   "scripts": [
+    "Pen Standard",
+    "Room Heat Load (EN 12831-1)",
+    "Template Alignment"
+   ],
+   "parts": [
+    "addon",
+    "tests"
+   ],
+   "assisted": 98,
+   "role": "contributor"
+  },
+  {
+   "name": "fuzesArch",
+   "login": "fuzesArch",
+   "commits": 54,
+   "reports": 0,
+   "tests": 0,
+   "since": "2025-11",
+   "components": {
+    "built": 13
+   },
+   "parts": [
+    "grasshopper"
+   ],
+   "role": "contributor"
+  },
+  {
+   "name": "cmartif",
+   "login": "cmartif",
+   "commits": 45,
+   "reports": 0,
+   "tests": 0,
+   "since": "2026-11",
+   "commands": {
+    "asked": {
+     "count": 2,
+     "areas": [
+      "Archicad and the add-on",
+      "elements"
+     ]
+    }
+   },
+   "parts": [
+    "tests"
+   ],
+   "role": "contributor"
+  },
+  {
+   "name": "grzegorzwilk",
+   "login": "grzegorzwilk",
+   "commits": 39,
+   "reports": 0,
+   "tests": 0,
+   "since": "2022-07",
+   "releases": 1,
+   "parts": [
+    "grasshopper"
+   ],
+   "role": "contributor"
+  },
+  {
+   "name": "Drew Parkinson",
+   "login": "kozure-dev",
+   "commits": 32,
+   "reports": 0,
+   "tests": 0,
+   "since": "2026-09",
+   "commands": {
+    "built": {
+     "count": 10,
+     "areas": [
+      "projects",
+      "solid element operations",
+      "library parts"
+     ]
+    }
+   },
+   "parts": [
+    "addon",
+    "scripts",
+    "website",
+    "tests"
+   ],
+   "role": "contributor"
+  },
+  {
+   "name": "Kaushik",
+   "login": "thekaushikls",
+   "commits": 31,
+   "reports": 0,
+   "tests": 0,
+   "since": "2022-09",
+   "releases": 1,
+   "parts": [
+    "grasshopper"
+   ],
+   "role": "contributor"
+  },
+  {
+   "name": "fertegi",
+   "login": "fertegi",
+   "commits": 24,
+   "reports": 0,
+   "tests": 0,
+   "since": "2026-02",
+   "commands": {
+    "built": {
+     "count": 5,
+     "areas": [
+      "Archicad and the add-on",
+      "views, layouts and the Navigator"
+     ]
+    }
+   },
+   "parts": [
+    "addon",
+    "scripts"
+   ],
+   "role": "contributor"
+  },
+  {
+   "name": "ooki-atsufumi",
+   "login": "ooki-atsufumi",
+   "commits": 24,
+   "reports": 0,
+   "tests": 0,
+   "since": "2026-10",
+   "commands": {
+    "built": {
+     "count": 6,
+     "areas": [
+      "elements",
+      "graphic overrides"
+     ]
+    }
+   },
+   "components": {
+    "built": 3
+   },
+   "parts": [
+    "addon",
+    "scripts",
+    "grasshopper"
+   ],
+   "assisted": 100,
+   "role": "contributor"
+  },
+  {
+   "name": "Aleš Dolenec",
+   "login": "alesdev88",
+   "commits": 20,
+   "reports": 0,
+   "tests": 0,
+   "since": "2026-09",
+   "commands": {
+    "built": {
+     "count": 5,
+     "areas": [
+      "classifications",
+      "properties"
+     ]
+    }
+   },
+   "parts": [
+    "addon",
+    "scripts"
+   ],
+   "assisted": 100,
+   "role": "contributor"
+  },
+  {
+   "name": "Lucas Becker",
+   "login": "runxel",
+   "commits": 20,
+   "reports": 0,
+   "tests": 0,
+   "since": "2025-06",
+   "commands": {
+    "built": {
+     "count": 4,
+     "areas": [
+      "projects",
+      "views, layouts and the Navigator"
+     ]
+    }
+   },
+   "parts": [
+    "website",
+    "addon",
+    "automation"
+   ],
+   "role": "maintainer"
+  },
+  {
+   "name": "JBENEITEZ",
+   "login": "JBENEITEZ",
+   "commits": 16,
+   "reports": 0,
+   "tests": 0,
+   "since": "2025-01",
+   "releases": 1,
+   "scripts": [
+    "Assign Home Story",
+    "Room Finishes from Zones",
+    "Zone Area Dashboard",
+    "Zones to Walls and Slabs"
+   ],
+   "role": "contributor"
+  },
+  {
+   "name": "bimgeek",
+   "login": "bimgeek",
+   "commits": 15,
+   "reports": 0,
+   "tests": 0,
+   "since": "2026-10",
+   "commands": {
+    "built": {
+     "count": 3,
+     "areas": [
+      "elements"
+     ]
+    }
+   },
+   "parts": [
+    "addon",
+    "tests",
+    "scripts"
+   ],
+   "assisted": 13,
+   "role": "contributor"
+  },
+  {
+   "name": "akunia",
+   "commits": 13,
+   "reports": 0,
+   "tests": 0,
+   "since": "2026-05",
+   "commands": {
+    "built": {
+     "count": 4,
+     "areas": [
+      "favorites",
+      "elements",
+      "library parts"
+     ]
+    }
+   },
+   "parts": [
+    "addon"
+   ],
+   "assisted": 100,
+   "role": "contributor"
+  },
+  {
+   "name": "Kappa-lo",
+   "login": "Kappa-lo",
+   "commits": 13,
+   "reports": 0,
+   "tests": 0,
+   "since": "2026-10",
+   "commands": {
+    "asked": {
+     "count": 1,
+     "areas": [
+      "attributes"
+     ]
+    }
+   },
+   "parts": [
+    "addon",
+    "scripts"
+   ],
+   "assisted": 100,
+   "role": "contributor"
+  },
+  {
+   "name": "akakaiju",
+   "login": "akakaiju",
+   "commits": 11,
+   "reports": 0,
+   "tests": 0,
+   "since": "2026-11",
+   "commands": {
+    "asked": {
+     "count": 3,
+     "areas": [
+      "projects"
+     ]
+    }
+   },
+   "role": "contributor"
+  },
+  {
+   "name": "Gigiasso",
+   "login": "Gigiasso",
+   "commits": 10,
+   "reports": 0,
+   "tests": 0,
+   "since": "2026-10",
+   "parts": [
+    "addon",
+    "tests"
+   ],
+   "assisted": 100,
+   "role": "contributor"
+  },
+  {
+   "name": "Paul Sheraton",
+   "login": "PyGuy2",
+   "commits": 10,
+   "reports": 0,
+   "tests": 0,
+   "since": "2026-12",
+   "parts": [
+    "addon"
+   ],
+   "assisted": 100,
+   "role": "contributor"
+  },
+  {
+   "name": "Sven Neumann",
+   "commits": 10,
+   "reports": 0,
+   "tests": 0,
+   "since": "2026-04",
+   "commands": {
+    "built": {
+     "count": 21,
+     "areas": [
+      "elements",
+      "views, layouts and the Navigator"
+     ]
+    }
+   },
+   "parts": [
+    "addon",
+    "website"
+   ],
+   "assisted": 100,
+   "role": "contributor"
+  },
+  {
+   "name": "Barancsuk Ádám",
+   "login": "brncsk",
+   "commits": 8,
+   "reports": 0,
+   "tests": 0,
+   "since": "2026-09",
+   "commands": {
+    "built": {
+     "count": 2,
+     "areas": [
+      "IFC",
+      "projects"
+     ]
+    }
+   },
+   "parts": [
+    "addon",
+    "scripts",
+    "tests"
+   ],
+   "assisted": 100,
+   "role": "contributor"
+  },
+  {
+   "name": "Developer",
+   "commits": 8,
+   "reports": 0,
+   "tests": 0,
+   "since": "2026-10",
+   "commands": {
+    "built": {
+     "count": 3,
+     "areas": [
+      "elements",
+      "favorites",
+      "properties"
+     ]
+    }
+   },
+   "parts": [
+    "website",
+    "addon",
+    "tests"
+   ],
+   "role": "contributor"
+  },
+  {
+   "name": "poco2018",
+   "login": "poco2018",
+   "commits": 8,
+   "reports": 0,
+   "tests": 0,
+   "since": "2022-10",
+   "releases": 1,
+   "role": "contributor"
+  },
+  {
+   "name": "leceta",
+   "login": "leceta",
+   "commits": 7,
+   "reports": 0,
+   "tests": 0,
+   "since": "2022-10",
+   "releases": 1,
+   "parts": [
+    "automation"
+   ],
+   "role": "contributor"
+  },
+  {
+   "name": "radry",
+   "login": "radry",
+   "commits": 7,
+   "reports": 0,
+   "tests": 0,
+   "since": "2026-11",
+   "scripts": [
+    "Hatch to 3D",
+    "Label Finder"
+   ],
+   "parts": [
+    "scripts"
+   ],
+   "role": "contributor"
+  },
+  {
+   "name": "Agnes Gaschitz",
+   "login": "Gaschitz",
+   "commits": 6,
+   "reports": 0,
+   "tests": 0,
+   "since": "2022-12",
+   "releases": 1,
+   "parts": [
+    "grasshopper"
+   ],
+   "role": "contributor"
+  },
+  {
+   "name": "AhnHG",
+   "login": "Archi-AHG",
+   "commits": 6,
+   "reports": 0,
+   "tests": 0,
+   "since": "2026-12",
+   "scripts": [
+    "Wall Cladding Auto-Place"
+   ],
+   "parts": [
+    "scripts"
+   ],
+   "assisted": 100,
+   "role": "contributor"
+  },
+  {
+   "name": "gabrielggordillo-boop",
+   "login": "gabrielggordillo-boop",
+   "commits": 6,
+   "reports": 0,
+   "tests": 0,
+   "since": "2026-11",
+   "commands": {
+    "asked": {
+     "count": 1,
+     "areas": [
+      "attributes"
+     ]
+    }
+   },
+   "components": {
+    "asked": 1
+   },
+   "role": "contributor"
+  },
+  {
+   "name": "Scott Yost",
+   "login": "Yostage",
+   "commits": 6,
+   "reports": 0,
+   "tests": 0,
+   "since": "2026-05",
+   "commands": {
+    "built": {
+     "count": 1,
+     "areas": [
+      "elements"
+     ]
+    }
+   },
+   "parts": [
+    "addon",
+    "scripts"
+   ],
+   "role": "contributor"
+  },
+  {
+   "name": "guimoretao",
+   "login": "guimoretao",
+   "commits": 5,
+   "reports": 0,
+   "tests": 0,
+   "since": "2026-11",
+   "role": "contributor"
+  },
+  {
+   "name": "SHINYA-OZ",
+   "login": "shinya-oz",
+   "commits": 5,
+   "reports": 0,
+   "tests": 0,
+   "since": "2026-12",
+   "role": "contributor"
+  },
+  {
+   "name": "gulatiishita99-wq",
+   "login": "gulatiishita99-wq",
+   "commits": 4,
+   "reports": 0,
+   "tests": 0,
+   "since": "2026-12",
+   "role": "contributor"
+  },
+  {
+   "name": "johnadamarchitect",
+   "login": "johnadamarchitect",
+   "commits": 4,
+   "reports": 0,
+   "tests": 0,
+   "since": "2026-11",
+   "role": "contributor"
+  }
+ ],
+ "memberHistory": [
+  {
+   "date": "2026-12-28",
+   "members": 782
+  }
+ ]
+}
